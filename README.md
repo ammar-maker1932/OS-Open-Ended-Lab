@@ -120,11 +120,3 @@ This repository contains the lab documentation, practical work, terminal screens
 ## Acknowledgement
 
 Special thanks to **Sir Uzair Janjua** for providing the opportunity to explore and practice Operating System concepts through this Open Ended Lab.
-
----
-
-\<p align="center">
-&#x20; \<strong>Operating Systems Lab | BSCS-5A\</strong>
-&#x20; \<br>
-&#x20; Developed by Ammar Rauf
-\</p>
